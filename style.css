@@ -1,0 +1,336 @@
+/* BASIC RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* BODY */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #eef2f8;
+    color: #26344a;
+    min-height: 100vh;
+    padding: 35px 15px;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(20, 40, 75, 0.12);
+}
+
+
+/* MAIN HEADING */
+
+.container > h1 {
+    background: linear-gradient(120deg, #10294d, #1766a5);
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+    font-size: 27px;
+    letter-spacing: 1px;
+}
+
+
+/* LOGIN SECTION */
+
+#loginSection {
+    padding: 50px 25px;
+    text-align: center;
+}
+
+.bank-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+#loginSection h2 {
+    color: #15385f;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #8794a6;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.attempt-info {
+    color: #d58a27;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+
+/* INPUT FIELDS */
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #dce3ec;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #1766a5;
+    box-shadow: 0 0 0 3px rgba(23, 102, 165, 0.12);
+}
+
+#pinInput {
+    max-width: 350px;
+    text-align: center;
+    letter-spacing: 5px;
+}
+
+
+/* BUTTONS */
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    margin: 7px 4px;
+    background: #1766a5;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(16, 76, 128, 0.18);
+}
+
+button:disabled {
+    background: #9ba7b5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* LOGIN BUTTON */
+
+#loginBtn {
+    width: 100%;
+    max-width: 350px;
+}
+
+
+/* DASHBOARD */
+
+#atmSection {
+    padding: 28px;
+}
+
+#atmSection > h2 {
+    color: #15385f;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+
+/* BALANCE CARD */
+
+.balance-box {
+    background: linear-gradient(130deg, #10294d, #1878b8);
+    color: white;
+    padding: 28px;
+    border-radius: 14px;
+    margin: 20px 0;
+    box-shadow: 0 8px 18px rgba(16, 41, 77, 0.2);
+}
+
+.balance-box p {
+    color: #dceeff;
+    margin-bottom: 12px;
+}
+
+.balance-box h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.account-label {
+    font-size: 12px;
+    color: #dceeff;
+}
+
+
+/* CHECK BALANCE */
+
+#checkBalanceBtn {
+    background: #18845b;
+}
+
+#checkBalanceBtn:hover {
+    background: #116c49;
+}
+
+
+/* FORM CARDS */
+
+.form-card,
+.statement-card {
+    background: #f7f9fc;
+    border: 1px solid #e3eaf2;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 22px;
+}
+
+.form-card h3,
+.statement-card h3 {
+    color: #263d5b;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.form-card input {
+    display: block;
+}
+
+
+/* DEPOSIT BUTTON */
+
+#depositBtn {
+    background: #16845b;
+}
+
+#depositBtn:hover {
+    background: #106b49;
+}
+
+
+/* WITHDRAW BUTTON */
+
+#withdrawBtn {
+    background: #d58a27;
+}
+
+#withdrawBtn:hover {
+    background: #b66d12;
+}
+
+
+/* STATEMENT BUTTON */
+
+#statementBtn {
+    background: #1766a5;
+}
+
+
+/* TRANSACTION LIST */
+
+#transactionList {
+    list-style: none;
+    margin-top: 15px;
+}
+
+#transactionList li {
+    background: white;
+    border: 1px solid #e3eaf2;
+    border-left: 4px solid #1766a5;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+
+/* DELETE ICON */
+
+.delete-icon {
+    background: #ffe5e5;
+    color: #c52f2f;
+    padding: 7px 11px;
+    border-radius: 6px;
+    font-size: 15px;
+    margin: 0;
+}
+
+.delete-icon:hover {
+    background: #d94343;
+    color: white;
+}
+
+
+/* RESET BUTTON */
+
+.reset-btn {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    background: #d94343;
+}
+
+.reset-btn:hover {
+    background: #b92727;
+}
+
+
+/* LOGOUT BUTTON */
+
+.logout-btn {
+    display: block;
+    width: 100%;
+    background: #263d5b;
+    margin-top: 12px;
+}
+
+.logout-btn:hover {
+    background: #152b47;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .container > h1 {
+        font-size: 22px;
+        padding: 23px 10px;
+    }
+
+    #atmSection {
+        padding: 20px 15px;
+    }
+
+    .balance-box h2 {
+        font-size: 27px;
+    }
+
+    button {
+        padding: 11px 14px;
+        font-size: 13px;
+    }
+
+    #transactionList li {
+        font-size: 13px;
+    }
+
+}

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ATM Banking System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- SweetAlert2 Library -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>ATM Banking System</h1>
+
+
+        <!-- LOGIN SECTION -->
+
+        <div id="loginSection">
+
+            <div class="bank-icon">🏦</div>
+
+            <h2>Welcome Back!</h2>
+
+            <p class="subtitle">Please enter your PIN to continue</p>
+
+            <input
+                type="password"
+                id="pinInput"
+                placeholder="Enter 4 Digit PIN"
+                maxlength="4"
+            >
+
+            <button id="loginBtn">Login</button>
+
+            <p class="attempt-info">
+                Maximum 3 incorrect attempts allowed.
+            </p>
+
+        </div>
+
+
+        <!-- ATM DASHBOARD -->
+
+        <div id="atmSection" style="display:none;">
+
+            <h2>Hello, <span id="userName"></span> 👋</h2>
+
+            <p class="subtitle">Welcome to your banking dashboard</p>
+
+
+            <!-- BALANCE CARD -->
+
+            <div class="balance-box">
+
+                <p>Available Balance</p>
+
+                <h2>₹ <span id="balance">0</span></h2>
+
+                <span class="account-label">Savings Account</span>
+
+            </div>
+
+
+            <!-- CHECK BALANCE -->
+
+            <button id="checkBalanceBtn">
+                Check Balance
+            </button>
+
+
+            <!-- DEPOSIT SECTION -->
+
+            <div class="form-card">
+
+                <h3>💰 Deposit Money</h3>
+
+                <input
+                    type="number"
+                    id="depositAmount"
+                    placeholder="Enter deposit amount"
+                >
+
+                <button id="depositBtn">
+                    Deposit Money
+                </button>
+
+            </div>
+
+
+            <!-- WITHDRAW SECTION -->
+
+            <div class="form-card">
+
+                <h3>💸 Withdraw Money</h3>
+
+                <input
+                    type="number"
+                    id="withdrawAmount"
+                    placeholder="Enter withdrawal amount"
+                >
+
+                <button id="withdrawBtn">
+                    Withdraw Money
+                </button>
+
+            </div>
+
+
+            <!-- MINI STATEMENT -->
+
+            <div class="statement-card">
+
+                <h3>📄 Mini Statement</h3>
+
+                <button id="statementBtn">
+                    View Transactions
+                </button>
+
+                <ul id="transactionList"></ul>
+
+            </div>
+
+
+            <!-- RESET DATA -->
+
+            <button id="resetBtn" class="reset-btn">
+                🗑️ Reset ATM Data
+            </button>
+
+
+            <!-- LOGOUT -->
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
